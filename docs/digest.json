@@ -1,6 +1,178 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T21:34:43.349459",
-  "sections": [],
-  "raw_response": "I am unable to set the date to a future date. Please provide today's date."
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T21:34:40.000000",
+  "sections": [
+    {
+      "name": "weather",
+      "data": {
+        "current": {
+          "description": "Light rain",
+          "feels_like": 66,
+          "humidity": 76,
+          "icon": "10d",
+          "temp": 66.2,
+          "wind_speed": 17.3
+        },
+        "forecast": [
+          {
+            "date": "2026-11-30",
+            "description": "Overcast clouds",
+            "icon": "04n",
+            "temp": 68.9
+          },
+          {
+            "date": "2026-12-01",
+            "description": "Broken clouds",
+            "icon": "04n",
+            "temp": 65.9
+          },
+          {
+            "date": "2026-12-02",
+            "description": "Clear sky",
+            "icon": "01n",
+            "temp": 63.2
+          },
+          {
+            "date": "2026-12-03",
+            "description": "Overcast clouds",
+            "icon": "04n",
+            "temp": 60.6
+          },
+          {
+            "date": "2026-12-04",
+            "description": "Moderate rain",
+            "icon": "10n",
+            "temp": 57.3
+          }
+        ],
+        "location": "San Jose",
+        "source": "OpenWeather API",
+        "timestamp": "2026-11-29T21:34:36.436378"
+      },
+      "timestamp": "2026-11-29T21:34:36.436378",
+      "source": "OpenWeather API"
+    },
+    {
+      "name": "sports",
+      "data": {
+        "source": "The Sports DB API",
+        "teams": [
+          {
+            "latest_game": "W 35-10 vs Vikings (2026-11-23)",
+            "league": "NFL",
+            "name": "San Francisco 49ers",
+            "next_game": "vs Seahawks on 2026-11-29",
+            "record": "Season in progress",
+            "standings": "N/A"
+          },
+          {
+            "latest_game": "W 4-1 vs Knights (2026-11-27)",
+            "league": "NHL",
+            "name": "San Jose Sharks",
+            "next_game": "@ Avalanche on 2026-11-29",
+            "record": "Season in progress",
+            "standings": "N/A"
+          },
+          {
+            "latest_game": "W 129-110 vs Kings (2026-11-26)",
+            "league": "NBA",
+            "name": "Golden State Warriors",
+            "next_game": "vs Clippers on 2026-11-30",
+            "record": "Season in progress",
+            "standings": "N/A"
+          }
+        ],
+        "timestamp": "2026-11-29T21:34:38.032183"
+      },
+      "timestamp": "2026-11-29T21:34:38.032183",
+      "source": "The Sports DB API"
+    },
+    {
+      "name": "tech",
+      "data": {
+        "articles": [
+          {
+            "category": "technology",
+            "published_at": "2026-11-29T21:29:31Z",
+            "source": "TechCrunch",
+            "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+            "title": "Whatever you do with AI, don\u2019t use it to secretly record your dates",
+            "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+          },
+          {
+            "category": "technology",
+            "published_at": "2026-11-29T20:02:26Z",
+            "source": "The Verge",
+            "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses ",
+            "title": "RuneScape breached, dev says change your password ASAP",
+            "url": "https://www.theverge.com/tech/1045947/runescape-breach"
+          },
+          {
+            "category": "technology",
+            "published_at": "2026-11-29T16:12:57Z",
+            "source": "Wired",
+            "summary": "For die-hard Amazon shoppers, the retailer\u2019s Black Friday Week sale runs through Cyber Monday. Score discounts on our favorite (and tested) products through November 30.",
+            "title": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off",
+            "url": "https://www.wired.com/story/amazon-black-friday-deals-11-29-2026/"
+          },
+          {
+            "category": "technology",
+            "published_at": "2026-11-27T13:00:00Z",
+            "source": "MIT Technology Review",
+            "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Our 2027 Innovators Under 35 competition is now op",
+            "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
+            "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/"
+          },
+          {
+            "category": "technology",
+            "published_at": "2026-11-29T20:20:12Z",
+            "source": "TechCrunch",
+            "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+            "title": "Is the newsletter business slowing down?",
+            "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/"
+          }
+        ],
+        "source": "RSS Feeds (TechCrunch, The Verge, Ars Technica, Wired, MIT Tech Review, VentureBeat)",
+        "timestamp": "2026-11-29T21:34:39.115820"
+      },
+      "timestamp": "2026-11-29T21:34:39.115820",
+      "source": "RSS Feeds (TechCrunch, The Verge, Ars Technica, Wired, MIT Tech Review, VentureBeat)"
+    },
+    {
+      "name": "market",
+      "data": {
+        "indexes": [
+          {
+            "change": 116.2,
+            "change_percent": 1.62,
+            "is_positive": true,
+            "name": "S&P 500",
+            "symbol": "^GSPC",
+            "value": 7283.2
+          },
+          {
+            "change": 116.2,
+            "change_percent": 1.62,
+            "is_positive": true,
+            "name": "NASDAQ",
+            "symbol": "^IXIC",
+            "value": 11888.8
+          },
+          {
+            "change": 92.5,
+            "change_percent": 1.02,
+            "is_positive": true,
+            "name": "DOW JONES",
+            "symbol": "^DJI",
+            "value": 9135.7
+          }
+        ],
+        "market_summary": "Markets rallied across all major indexes on positive sentiment.",
+        "source": "Alpha Vantage API (via ETF proxies)",
+        "timestamp": "2026-11-29T21:34:39.499756"
+      },
+      "timestamp": "2026-11-29T21:34:39.499756",
+      "source": "Alpha Vantage API (via ETF proxies)"
+    }
+  ]
 }
