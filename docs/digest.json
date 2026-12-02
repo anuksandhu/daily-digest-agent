@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T04:27:38.534162",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T12:15:49.300528",
   "sections": [
     {
       "data": {
         "current": {
-          "description": "Broken clouds",
-          "feels_like": 56.6,
-          "humidity": 85,
-          "icon": "04n",
-          "temp": 57.2,
-          "wind_speed": 3.4
+          "description": "Clear sky",
+          "feels_like": 49.2,
+          "humidity": 88,
+          "icon": "01n",
+          "temp": 49.2,
+          "wind_speed": 0.5
         },
         "forecast": [
-          {
-            "date": "2026-12-01",
-            "description": "Light rain",
-            "icon": "10n",
-            "temp": 57.2
-          },
           {
             "date": "2026-12-02",
             "description": "Clear sky",
             "icon": "01n",
-            "temp": 62.5
+            "temp": 63.1
           },
           {
             "date": "2026-12-03",
             "description": "Overcast clouds",
             "icon": "04n",
-            "temp": 61.1
+            "temp": 58.3
           },
           {
             "date": "2026-12-04",
-            "description": "Light rain",
-            "icon": "10n",
+            "description": "Few clouds",
+            "icon": "02n",
             "temp": 55.9
           },
           {
             "date": "2026-12-05",
             "description": "Clear sky",
             "icon": "01n",
-            "temp": 57.6
+            "temp": 57.9
+          },
+          {
+            "date": "2026-12-06",
+            "description": "Overcast clouds",
+            "icon": "04n",
+            "temp": 55.9
           }
         ],
         "location": "San Jose",
         "source": "OpenWeather API",
-        "timestamp": "2026-12-01T04:27:35.522874"
+        "timestamp": "2026-12-02T12:15:45.792651"
       },
       "name": "weather",
       "source": "OpenWeather API",
-      "timestamp": "2026-12-01T04:27:35.522874"
+      "timestamp": "2026-12-02T12:15:45.792651"
     },
     {
       "data": {
@@ -81,82 +81,82 @@
             "standings": "N/A"
           }
         ],
-        "timestamp": "2026-12-01T04:27:37.340190"
+        "timestamp": "2026-12-02T12:15:47.673456"
       },
       "name": "sports",
       "source": "The Sports DB API",
-      "timestamp": "2026-12-01T04:27:37.340190"
+      "timestamp": "2026-12-02T12:15:47.673456"
     },
     {
       "data": {
         "articles": [
           {
             "category": "technology",
-            "published_at": "2026-11-30T23:27:25Z",
+            "published_at": "2026-12-01T21:21:29Z",
             "source": "TechCrunch",
-            "summary": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
-            "title": "Allstate\u2019s tech outage enters second week as some systems come back online",
-            "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/"
+            "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+            "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+            "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-01T03:30:28Z",
+            "published_at": "2026-12-02T12:00:00Z",
             "source": "The Verge",
-            "summary": "Cyber Monday is drawing to a close, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals have expired in the last few days; however,",
-            "title": "The best last-minute deals to grab before Cyber Monday ends",
-            "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas"
+            "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with",
+            "title": "Will Congress hunt Jensen Huang for sport?",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics"
           },
           {
             "category": "technology",
-            "published_at": "2026-11-30T22:19:21Z",
+            "published_at": "2026-12-02T12:00:02Z",
             "source": "Ars Technica",
-            "summary": "Platform review process can\\'t keep up with \"the recent substantial increase in games.\"",
-            "title": "February\\'s Steam Next Fest is canceled as Valve is swamped by AI slop",
-            "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
+            "summary": "Two MMR doses offers the best protection; some adults may want to check their records.",
+            "title": "The quick guide for protecting yourself against measles now that it's back",
+            "url": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-01T00:35:13Z",
+            "published_at": "2026-12-02T11:00:00Z",
             "source": "Wired",
-            "summary": "Large swaths of Southern California are under flash flood warnings as a powerful storm brings heavy rains and gusty winds ashore starting Monday evening.",
-            "title": "Los Angeles Faces an \u2018Extreme Amount of Water\u2019 From a Massive Storm",
-            "url": "https://www.wired.com/story/los-angeles-faces-flash-flooding-from-massive-storm/"
+            "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead\u2014free of corporate control.",
+            "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+            "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/"
           },
           {
             "category": "technology",
-            "published_at": "2026-11-30T18:19:07Z",
+            "published_at": "2026-12-02T10:00:00Z",
             "source": "MIT Technology Review",
-            "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\u00a0sign up here. At a conference in the UK\u2019s Houses of Parliament last week, Ti",
-            "title": "AI has helped crack the No. 1 problem in math. What now?",
-            "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+            "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what\u2019s coming in 2027? Join MIT Technology Review executive editor ",
+            "title": "Roundtables: What\u2019s Working, What\u2019s Changing, What\u2019s Next in 2027",
+            "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
           }
         ],
         "source": "RSS Feeds (TechCrunch, The Verge, Ars Technica, Wired, MIT Tech Review, VentureBeat)",
-        "timestamp": "2026-12-01T04:27:38.235926"
+        "timestamp": "2026-12-02T12:15:48.507896"
       },
       "name": "tech",
       "source": "RSS Feeds (TechCrunch, The Verge, Ars Technica, Wired, MIT Tech Review, VentureBeat)",
-      "timestamp": "2026-12-01T04:27:38.235926"
+      "timestamp": "2026-12-02T12:15:48.507896"
     },
     {
       "data": {
         "indexes": [
           {
-            "change": 46,
-            "change_percent": 0.63,
+            "change": 61.3,
+            "change_percent": 0.84,
             "is_positive": true,
             "name": "S&P 500",
             "symbol": "^GSPC",
-            "value": 7329.2
+            "value": 7390.5
           }
         ],
         "market_summary": "Markets rallied across all major indexes on positive sentiment.",
         "source": "Alpha Vantage API (via ETF proxies)",
-        "timestamp": "2026-12-01T04:27:38.534162"
+        "timestamp": "2026-12-02T12:15:48.805088"
       },
       "name": "market",
       "source": "Alpha Vantage API (via ETF proxies)",
-      "timestamp": "2026-12-01T04:27:38.534162"
+      "timestamp": "2026-12-02T12:15:48.805088"
     }
   ]
 }
