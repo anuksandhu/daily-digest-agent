@@ -1,58 +1,59 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T12:15:49.300528",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T16:19:02.243677",
   "sections": [
     {
+      "name": "weather",
       "data": {
         "current": {
-          "description": "Clear sky",
-          "feels_like": 49.2,
-          "humidity": 88,
-          "icon": "01n",
-          "temp": 49.2,
-          "wind_speed": 0.5
+          "description": "Moderate rain",
+          "feels_like": 52.6,
+          "humidity": 92,
+          "icon": "10d",
+          "temp": 53.2,
+          "wind_speed": 6
         },
         "forecast": [
           {
-            "date": "2026-12-02",
-            "description": "Clear sky",
-            "icon": "01n",
-            "temp": 63.1
-          },
-          {
             "date": "2026-12-03",
-            "description": "Overcast clouds",
-            "icon": "04n",
-            "temp": 58.3
+            "description": "Light rain",
+            "icon": "10d",
+            "temp": 55.7
           },
           {
             "date": "2026-12-04",
-            "description": "Few clouds",
-            "icon": "02n",
-            "temp": 55.9
+            "description": "Clear sky",
+            "icon": "01n",
+            "temp": 57.8
           },
           {
             "date": "2026-12-05",
             "description": "Clear sky",
             "icon": "01n",
-            "temp": 57.9
+            "temp": 58.1
           },
           {
             "date": "2026-12-06",
             "description": "Overcast clouds",
             "icon": "04n",
-            "temp": 55.9
+            "temp": 57.7
+          },
+          {
+            "date": "2026-12-07",
+            "description": "Clear sky",
+            "icon": "01n",
+            "temp": 57
           }
         ],
         "location": "San Jose",
         "source": "OpenWeather API",
-        "timestamp": "2026-12-02T12:15:45.792651"
+        "timestamp": "2026-12-03T16:18:58.658002"
       },
-      "name": "weather",
-      "source": "OpenWeather API",
-      "timestamp": "2026-12-02T12:15:45.792651"
+      "timestamp": "2026-12-03T16:18:58.658002",
+      "source": "OpenWeather API"
     },
     {
+      "name": "sports",
       "data": {
         "source": "The Sports DB API",
         "teams": [
@@ -68,95 +69,94 @@
             "latest_game": "W 4-1 vs Knights (2026-11-27)",
             "league": "NHL",
             "name": "San Jose Sharks",
-            "next_game": "@ Devils on 2026-12-02",
+            "next_game": "@ Rangers on 2026-12-04",
             "record": "Season in progress",
             "standings": "N/A"
           },
           {
-            "latest_game": "W 105-103 vs Clippers (2026-11-30)",
+            "latest_game": "L 110-114 vs Jazz (2026-12-02)",
             "league": "NBA",
             "name": "Golden State Warriors",
-            "next_game": "vs Jazz on 2026-12-02",
+            "next_game": "@ Pelicans on 2026-12-08",
             "record": "Season in progress",
             "standings": "N/A"
           }
         ],
-        "timestamp": "2026-12-02T12:15:47.673456"
+        "timestamp": "2026-12-03T16:19:00.634738"
       },
-      "name": "sports",
-      "source": "The Sports DB API",
-      "timestamp": "2026-12-02T12:15:47.673456"
+      "timestamp": "2026-12-03T16:19:00.634738",
+      "source": "The Sports DB API"
     },
     {
+      "name": "tech",
       "data": {
         "articles": [
           {
             "category": "technology",
-            "published_at": "2026-12-01T21:21:29Z",
+            "published_at": "2026-12-03T15:44:54Z",
             "source": "TechCrunch",
-            "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-            "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-            "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+            "summary": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, film-like photography, and playful design -- but not AI.",
+            "title": "Apple\u2019s iPhone App of the Year is a playful camera app that shuns AI",
+            "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-02T12:00:00Z",
+            "published_at": "2026-12-03T16:16:41Z",
             "source": "The Verge",
-            "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with",
-            "title": "Will Congress hunt Jensen Huang for sport?",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics"
+            "summary": "Flock is laying off 28 percent of its employees as its automated license plate readers (ALPRs) face backlash across the US. In an email to staff, Flock CEO Garrett Langley and chief people officer Pai",
+            "title": "Flock is laying off 28 percent of its workers after \u2018challenging\u2019 year",
+            "url": "https://www.theverge.com/tech/1049496/flock-is-laying-off-28-percent-of-its-workers-after-challenging-year"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-02T12:00:02Z",
+            "published_at": "2026-12-02T21:59:12Z",
             "source": "Ars Technica",
-            "summary": "Two MMR doses offers the best protection; some adults may want to check their records.",
-            "title": "The quick guide for protecting yourself against measles now that it's back",
-            "url": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/"
+            "summary": "The beloved actor and two-time Oscar winner died at the age of 93.",
+            "title": "Our 24 favorite Michael Caine performances",
+            "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-02T11:00:00Z",
+            "published_at": "2026-12-03T14:00:00Z",
             "source": "Wired",
-            "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead\u2014free of corporate control.",
-            "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-            "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/"
+            "summary": "Gentlr promises a \u201czero rupture\u201d breakup with the help of an AI replica. It\u2019s a fake startup promoting a horror film\u2014but the future it imagines is already here.",
+            "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+            "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-02T10:00:00Z",
+            "published_at": "2026-12-03T14:00:00Z",
             "source": "MIT Technology Review",
-            "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what\u2019s coming in 2027? Join MIT Technology Review executive editor ",
-            "title": "Roundtables: What\u2019s Working, What\u2019s Changing, What\u2019s Next in 2027",
-            "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
+            "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signa",
+            "title": "Rethinking governance for AI at scale",
+            "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
           }
         ],
         "source": "RSS Feeds (TechCrunch, The Verge, Ars Technica, Wired, MIT Tech Review, VentureBeat)",
-        "timestamp": "2026-12-02T12:15:48.507896"
+        "timestamp": "2026-12-03T16:19:01.392844"
       },
-      "name": "tech",
-      "source": "RSS Feeds (TechCrunch, The Verge, Ars Technica, Wired, MIT Tech Review, VentureBeat)",
-      "timestamp": "2026-12-02T12:15:48.507896"
+      "timestamp": "2026-12-03T16:19:01.392844",
+      "source": "RSS Feeds (TechCrunch, The Verge, Ars Technica, Wired, MIT Tech Review, VentureBeat)"
     },
     {
+      "name": "market",
       "data": {
         "indexes": [
           {
-            "change": 61.3,
-            "change_percent": 0.84,
-            "is_positive": true,
+            "change": -1.9,
+            "change_percent": -0.03,
+            "is_positive": false,
             "name": "S&P 500",
             "symbol": "^GSPC",
-            "value": 7390.5
+            "value": 7388.6
           }
         ],
-        "market_summary": "Markets rallied across all major indexes on positive sentiment.",
+        "market_summary": "Markets declined on concerns about economic outlook.",
         "source": "Alpha Vantage API (via ETF proxies)",
-        "timestamp": "2026-12-02T12:15:48.805088"
+        "timestamp": "2026-12-03T16:19:01.752422"
       },
-      "name": "market",
-      "source": "Alpha Vantage API (via ETF proxies)",
-      "timestamp": "2026-12-02T12:15:48.805088"
+      "timestamp": "2026-12-03T16:19:01.752422",
+      "source": "Alpha Vantage API (via ETF proxies)"
     }
   ]
 }
