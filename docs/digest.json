@@ -1,59 +1,58 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T16:19:02.243677",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T21:49:44.248867",
   "sections": [
     {
-      "name": "weather",
       "data": {
         "current": {
-          "description": "Moderate rain",
-          "feels_like": 52.6,
-          "humidity": 92,
-          "icon": "10d",
-          "temp": 53.2,
-          "wind_speed": 6
+          "description": "Scattered clouds",
+          "feels_like": 57.5,
+          "humidity": 75,
+          "icon": "03d",
+          "temp": 58.4,
+          "wind_speed": 16.1
         },
         "forecast": [
-          {
-            "date": "2026-12-03",
-            "description": "Light rain",
-            "icon": "10d",
-            "temp": 55.7
-          },
-          {
-            "date": "2026-12-04",
-            "description": "Clear sky",
-            "icon": "01n",
-            "temp": 57.8
-          },
           {
             "date": "2026-12-05",
             "description": "Clear sky",
             "icon": "01n",
-            "temp": 58.1
+            "temp": 57.4
           },
           {
             "date": "2026-12-06",
-            "description": "Overcast clouds",
-            "icon": "04n",
-            "temp": 57.7
+            "description": "Scattered clouds",
+            "icon": "03n",
+            "temp": 56.5
           },
           {
             "date": "2026-12-07",
             "description": "Clear sky",
             "icon": "01n",
-            "temp": 57
+            "temp": 57.3
+          },
+          {
+            "date": "2026-12-08",
+            "description": "Clear sky",
+            "icon": "01n",
+            "temp": 60
+          },
+          {
+            "date": "2026-12-09",
+            "description": "Clear sky",
+            "icon": "01n",
+            "temp": 59.5
           }
         ],
         "location": "San Jose",
         "source": "OpenWeather API",
-        "timestamp": "2026-12-03T16:18:58.658002"
+        "timestamp": "2026-12-04T21:49:41.319433"
       },
-      "timestamp": "2026-12-03T16:18:58.658002",
-      "source": "OpenWeather API"
+      "name": "weather",
+      "source": "OpenWeather API",
+      "timestamp": "2026-12-04T21:49:41.319433"
     },
     {
-      "name": "sports",
       "data": {
         "source": "The Sports DB API",
         "teams": [
@@ -82,81 +81,82 @@
             "standings": "N/A"
           }
         ],
-        "timestamp": "2026-12-03T16:19:00.634738"
+        "timestamp": "2026-12-04T21:49:43.124385"
       },
-      "timestamp": "2026-12-03T16:19:00.634738",
-      "source": "The Sports DB API"
+      "name": "sports",
+      "source": "The Sports DB API",
+      "timestamp": "2026-12-04T21:49:43.124385"
     },
     {
-      "name": "tech",
       "data": {
         "articles": [
           {
             "category": "technology",
-            "published_at": "2026-12-03T15:44:54Z",
+            "published_at": "2026-12-04T21:02:42Z",
             "source": "TechCrunch",
-            "summary": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, film-like photography, and playful design -- but not AI.",
-            "title": "Apple\u2019s iPhone App of the Year is a playful camera app that shuns AI",
-            "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/"
+            "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+            "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+            "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-03T16:16:41Z",
+            "published_at": "2026-12-04T18:45:03Z",
             "source": "The Verge",
-            "summary": "Flock is laying off 28 percent of its employees as its automated license plate readers (ALPRs) face backlash across the US. In an email to staff, Flock CEO Garrett Langley and chief people officer Pai",
-            "title": "Flock is laying off 28 percent of its workers after \u2018challenging\u2019 year",
-            "url": "https://www.theverge.com/tech/1049496/flock-is-laying-off-28-percent-of-its-workers-after-challenging-year"
+            "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came",
+            "title": "Trump is flip-flopping on Jensen Huang \u2014 or is he?",
+            "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-02T21:59:12Z",
+            "published_at": "2026-12-04T19:48:39Z",
             "source": "Ars Technica",
-            "summary": "The beloved actor and two-time Oscar winner died at the age of 93.",
-            "title": "Our 24 favorite Michael Caine performances",
-            "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/"
+            "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+            "title": "Ars Live: How to make sure AI benefits society",
+            "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-03T14:00:00Z",
+            "published_at": "2026-12-04T16:00:00Z",
             "source": "Wired",
-            "summary": "Gentlr promises a \u201czero rupture\u201d breakup with the help of an AI replica. It\u2019s a fake startup promoting a horror film\u2014but the future it imagines is already here.",
-            "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-            "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/"
+            "summary": "The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It\u2019s time for him to go.",
+            "title": "Jensen Huang\u2019s Testimony Was an Embarrassment",
+            "url": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-03T14:00:00Z",
+            "published_at": "2026-12-04T13:10:00Z",
             "source": "MIT Technology Review",
-            "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signa",
-            "title": "Rethinking governance for AI at scale",
-            "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+            "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest",
+            "title": "The Download: Air-breathing satellites and AI\u2019s drug industry takeover",
+            "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
           }
         ],
         "source": "RSS Feeds (TechCrunch, The Verge, Ars Technica, Wired, MIT Tech Review, VentureBeat)",
-        "timestamp": "2026-12-03T16:19:01.392844"
+        "timestamp": "2026-12-04T21:49:43.915398"
       },
-      "timestamp": "2026-12-03T16:19:01.392844",
-      "source": "RSS Feeds (TechCrunch, The Verge, Ars Technica, Wired, MIT Tech Review, VentureBeat)"
+      "name": "tech",
+      "source": "RSS Feeds (TechCrunch, The Verge, Ars Technica, Wired, MIT Tech Review, VentureBeat)",
+      "timestamp": "2026-12-04T21:49:43.915398"
     },
     {
-      "name": "market",
       "data": {
         "indexes": [
           {
-            "change": -1.9,
-            "change_percent": -0.03,
+            "change": -111,
+            "change_percent": -1.5,
             "is_positive": false,
             "name": "S&P 500",
             "symbol": "^GSPC",
-            "value": 7388.6
+            "value": 7280.8
           }
         ],
         "market_summary": "Markets declined on concerns about economic outlook.",
         "source": "Alpha Vantage API (via ETF proxies)",
-        "timestamp": "2026-12-03T16:19:01.752422"
+        "timestamp": "2026-12-04T21:49:44.248867"
       },
-      "timestamp": "2026-12-03T16:19:01.752422",
-      "source": "Alpha Vantage API (via ETF proxies)"
+      "name": "market",
+      "source": "Alpha Vantage API (via ETF proxies)",
+      "timestamp": "2026-12-04T21:49:44.248867"
     }
   ]
 }
