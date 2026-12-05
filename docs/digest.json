@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T21:49:44.248867",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T21:44:16.234567",
   "sections": [
     {
       "data": {
         "current": {
           "description": "Scattered clouds",
-          "feels_like": 57.5,
-          "humidity": 75,
+          "feels_like": 57.2,
+          "humidity": 51,
           "icon": "03d",
-          "temp": 58.4,
-          "wind_speed": 16.1
+          "temp": 59.2,
+          "wind_speed": 5.8
         },
         "forecast": [
           {
-            "date": "2026-12-05",
+            "date": "2026-12-06",
             "description": "Clear sky",
             "icon": "01n",
-            "temp": 57.4
-          },
-          {
-            "date": "2026-12-06",
-            "description": "Scattered clouds",
-            "icon": "03n",
-            "temp": 56.5
+            "temp": 58.5
           },
           {
             "date": "2026-12-07",
             "description": "Clear sky",
             "icon": "01n",
-            "temp": 57.3
+            "temp": 57.5
           },
           {
             "date": "2026-12-08",
             "description": "Clear sky",
             "icon": "01n",
-            "temp": 60
+            "temp": 58.4
           },
           {
             "date": "2026-12-09",
             "description": "Clear sky",
             "icon": "01n",
-            "temp": 59.5
+            "temp": 62
+          },
+          {
+            "date": "2026-12-10",
+            "description": "Scattered clouds",
+            "icon": "03n",
+            "temp": 59.3
           }
         ],
         "location": "San Jose",
         "source": "OpenWeather API",
-        "timestamp": "2026-12-04T21:49:41.319433"
+        "timestamp": "2026-12-05T21:44:13.592613"
       },
       "name": "weather",
       "source": "OpenWeather API",
-      "timestamp": "2026-12-04T21:49:41.319433"
+      "timestamp": "2026-12-05T21:44:13.592613"
     },
     {
       "data": {
@@ -68,7 +68,7 @@
             "latest_game": "W 4-1 vs Knights (2026-11-27)",
             "league": "NHL",
             "name": "San Jose Sharks",
-            "next_game": "@ Rangers on 2026-12-04",
+            "next_game": "@ Islanders on 2026-12-05",
             "record": "Season in progress",
             "standings": "N/A"
           },
@@ -81,30 +81,30 @@
             "standings": "N/A"
           }
         ],
-        "timestamp": "2026-12-04T21:49:43.124385"
+        "timestamp": "2026-12-05T21:44:14.933227"
       },
       "name": "sports",
       "source": "The Sports DB API",
-      "timestamp": "2026-12-04T21:49:43.124385"
+      "timestamp": "2026-12-05T21:44:14.933227"
     },
     {
       "data": {
         "articles": [
           {
             "category": "technology",
-            "published_at": "2026-12-04T21:02:42Z",
+            "published_at": "2026-12-05T20:22:40Z",
             "source": "TechCrunch",
-            "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-            "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-            "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+            "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+            "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+            "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-04T18:45:03Z",
+            "published_at": "2026-12-05T20:33:04Z",
             "source": "The Verge",
-            "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came",
-            "title": "Trump is flip-flopping on Jensen Huang \u2014 or is he?",
-            "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+            "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with",
+            "title": "Fortnite launches its \u2018next era\u2019 with a new way to play",
+            "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person"
           },
           {
             "category": "technology",
@@ -116,11 +116,11 @@
           },
           {
             "category": "technology",
-            "published_at": "2026-12-04T16:00:00Z",
+            "published_at": "2026-12-05T13:00:00Z",
             "source": "Wired",
-            "summary": "The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It\u2019s time for him to go.",
-            "title": "Jensen Huang\u2019s Testimony Was an Embarrassment",
-            "url": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/"
+            "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you\u2019d be forgiven for freaking out about rumors that encryption is broken (it\u2019s not).",
+            "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+            "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
           },
           {
             "category": "technology",
@@ -132,11 +132,11 @@
           }
         ],
         "source": "RSS Feeds (TechCrunch, The Verge, Ars Technica, Wired, MIT Tech Review, VentureBeat)",
-        "timestamp": "2026-12-04T21:49:43.915398"
+        "timestamp": "2026-12-05T21:44:15.555918"
       },
       "name": "tech",
       "source": "RSS Feeds (TechCrunch, The Verge, Ars Technica, Wired, MIT Tech Review, VentureBeat)",
-      "timestamp": "2026-12-04T21:49:43.915398"
+      "timestamp": "2026-12-05T21:44:15.555918"
     },
     {
       "data": {
@@ -152,11 +152,11 @@
         ],
         "market_summary": "Markets declined on concerns about economic outlook.",
         "source": "Alpha Vantage API (via ETF proxies)",
-        "timestamp": "2026-12-04T21:49:44.248867"
+        "timestamp": "2026-12-05T21:44:15.799719"
       },
       "name": "market",
       "source": "Alpha Vantage API (via ETF proxies)",
-      "timestamp": "2026-12-04T21:49:44.248867"
+      "timestamp": "2026-12-05T21:44:15.799719"
     }
   ]
 }
