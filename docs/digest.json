@@ -1,58 +1,59 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T21:44:16.234567",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T03:22:01.132000",
   "sections": [
     {
+      "name": "weather",
       "data": {
         "current": {
-          "description": "Scattered clouds",
-          "feels_like": 57.2,
-          "humidity": 51,
-          "icon": "03d",
-          "temp": 59.2,
-          "wind_speed": 5.8
+          "description": "Clear sky",
+          "feels_like": 46.7,
+          "humidity": 70,
+          "icon": "01n",
+          "temp": 47.8,
+          "wind_speed": 3.4
         },
         "forecast": [
-          {
-            "date": "2026-12-06",
-            "description": "Clear sky",
-            "icon": "01n",
-            "temp": 58.5
-          },
-          {
-            "date": "2026-12-07",
-            "description": "Clear sky",
-            "icon": "01n",
-            "temp": 57.5
-          },
           {
             "date": "2026-12-08",
             "description": "Clear sky",
             "icon": "01n",
-            "temp": 58.4
+            "temp": 62.9
           },
           {
             "date": "2026-12-09",
             "description": "Clear sky",
             "icon": "01n",
-            "temp": 62
+            "temp": 60.3
           },
           {
             "date": "2026-12-10",
-            "description": "Scattered clouds",
-            "icon": "03n",
-            "temp": 59.3
+            "description": "Clear sky",
+            "icon": "01n",
+            "temp": 58.4
+          },
+          {
+            "date": "2026-12-11",
+            "description": "Clear sky",
+            "icon": "01n",
+            "temp": 57.2
+          },
+          {
+            "date": "2026-12-12",
+            "description": "Clear sky",
+            "icon": "01n",
+            "temp": 55.1
           }
         ],
         "location": "San Jose",
         "source": "OpenWeather API",
-        "timestamp": "2026-12-05T21:44:13.592613"
+        "timestamp": "2026-12-08T03:21:58.809108"
       },
-      "name": "weather",
-      "source": "OpenWeather API",
-      "timestamp": "2026-12-05T21:44:13.592613"
+      "timestamp": "2026-12-08T03:21:58.809108",
+      "source": "OpenWeather API"
     },
     {
+      "name": "sports",
       "data": {
         "source": "The Sports DB API",
         "teams": [
@@ -60,7 +61,7 @@
             "latest_game": "W 20-17 vs Seahawks (2026-11-29)",
             "league": "NFL",
             "name": "San Francisco 49ers",
-            "next_game": "@ Giants on 2026-12-06",
+            "next_game": "vs Rams on 2026-12-13",
             "record": "Season in progress",
             "standings": "N/A"
           },
@@ -68,7 +69,7 @@
             "latest_game": "W 4-1 vs Knights (2026-11-27)",
             "league": "NHL",
             "name": "San Jose Sharks",
-            "next_game": "@ Islanders on 2026-12-05",
+            "next_game": "vs Kraken on 2026-12-09",
             "record": "Season in progress",
             "standings": "N/A"
           },
@@ -81,82 +82,81 @@
             "standings": "N/A"
           }
         ],
-        "timestamp": "2026-12-05T21:44:14.933227"
+        "timestamp": "2026-12-08T03:22:00.049340"
       },
-      "name": "sports",
-      "source": "The Sports DB API",
-      "timestamp": "2026-12-05T21:44:14.933227"
+      "timestamp": "2026-12-08T03:22:00.049340",
+      "source": "The Sports DB API"
     },
     {
+      "name": "tech",
       "data": {
         "articles": [
           {
             "category": "technology",
-            "published_at": "2026-12-05T20:22:40Z",
+            "published_at": "2026-12-07T23:21:34Z",
             "source": "TechCrunch",
-            "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-            "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
-            "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+            "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+            "title": "Instinct and DoorDash team up for agent-led deliveries",
+            "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-05T20:33:04Z",
+            "published_at": "2026-12-08T00:40:03Z",
             "source": "The Verge",
-            "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with",
-            "title": "Fortnite launches its \u2018next era\u2019 with a new way to play",
-            "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person"
+            "summary": "The Lego Smart Brick might not be the true technological marvel that The Lego Group\\'s rolling out this year. The company\\'s beginning to produce new Lego bricks that contain tiny working mechanisms - b",
+            "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+            "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-04T19:48:39Z",
+            "published_at": "2026-12-07T19:02:43Z",
             "source": "Ars Technica",
-            "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-            "title": "Ars Live: How to make sure AI benefits society",
-            "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
+            "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+            "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+            "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-05T13:00:00Z",
+            "published_at": "2026-12-08T00:15:08Z",
             "source": "Wired",
-            "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you\u2019d be forgiven for freaking out about rumors that encryption is broken (it\u2019s not).",
-            "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-            "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+            "summary": "In congressional testimony released Monday, Tim Teter offered a more cautious account than Jensen Huang of Nvidia\u2019s efforts to comply with US export controls.",
+            "title": "Jensen Huang and Nvidia\u2019s Top Lawyer Can\u2019t Get Their Stories Straight",
+            "url": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-04T13:10:00Z",
+            "published_at": "2026-12-07T18:28:21Z",
             "source": "MIT Technology Review",
-            "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest",
-            "title": "The Download: Air-breathing satellites and AI\u2019s drug industry takeover",
-            "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
+            "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\u00a0sign up here. Cryptography\u2014which hides sensitive data like bank information ",
+            "title": "AI\u2019s cryptography scare exposed a communication problem that isn\u2019t going away",
+            "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
           }
         ],
         "source": "RSS Feeds (TechCrunch, The Verge, Ars Technica, Wired, MIT Tech Review, VentureBeat)",
-        "timestamp": "2026-12-05T21:44:15.555918"
+        "timestamp": "2026-12-08T03:22:00.805489"
       },
-      "name": "tech",
-      "source": "RSS Feeds (TechCrunch, The Verge, Ars Technica, Wired, MIT Tech Review, VentureBeat)",
-      "timestamp": "2026-12-05T21:44:15.555918"
+      "timestamp": "2026-12-08T03:22:00.805489",
+      "source": "RSS Feeds (TechCrunch, The Verge, Ars Technica, Wired, MIT Tech Review, VentureBeat)"
     },
     {
+      "name": "market",
       "data": {
         "indexes": [
           {
-            "change": -111,
-            "change_percent": -1.5,
+            "change": -69.4,
+            "change_percent": -0.95,
             "is_positive": false,
             "name": "S&P 500",
             "symbol": "^GSPC",
-            "value": 7280.8
+            "value": 7211.4
           }
         ],
         "market_summary": "Markets declined on concerns about economic outlook.",
         "source": "Alpha Vantage API (via ETF proxies)",
-        "timestamp": "2026-12-05T21:44:15.799719"
+        "timestamp": "2026-12-08T03:22:00.923364"
       },
-      "name": "market",
-      "source": "Alpha Vantage API (via ETF proxies)",
-      "timestamp": "2026-12-05T21:44:15.799719"
+      "timestamp": "2026-12-08T03:22:00.923364",
+      "source": "Alpha Vantage API (via ETF proxies)"
     }
   ]
 }
