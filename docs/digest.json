@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T03:22:01.132000",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T06:56:01.318452",
   "sections": [
     {
       "name": "weather",
       "data": {
         "current": {
           "description": "Clear sky",
-          "feels_like": 46.7,
-          "humidity": 70,
+          "feels_like": 45.7,
+          "humidity": 75,
           "icon": "01n",
-          "temp": 47.8,
-          "wind_speed": 3.4
+          "temp": 45.7,
+          "wind_speed": 2
         },
         "forecast": [
           {
-            "date": "2026-12-08",
-            "description": "Clear sky",
-            "icon": "01n",
-            "temp": 62.9
-          },
-          {
-            "date": "2026-12-09",
-            "description": "Clear sky",
-            "icon": "01n",
-            "temp": 60.3
-          },
-          {
-            "date": "2026-12-10",
-            "description": "Clear sky",
-            "icon": "01n",
-            "temp": 58.4
-          },
-          {
-            "date": "2026-12-11",
-            "description": "Clear sky",
-            "icon": "01n",
-            "temp": 57.2
-          },
-          {
             "date": "2026-12-12",
+            "description": "Scattered clouds",
+            "icon": "03n",
+            "temp": 59.6
+          },
+          {
+            "date": "2026-12-13",
+            "description": "Few clouds",
+            "icon": "02n",
+            "temp": 54.9
+          },
+          {
+            "date": "2026-12-14",
             "description": "Clear sky",
             "icon": "01n",
-            "temp": 55.1
+            "temp": 60.6
+          },
+          {
+            "date": "2026-12-15",
+            "description": "Broken clouds",
+            "icon": "04n",
+            "temp": 57.6
+          },
+          {
+            "date": "2026-12-16",
+            "description": "Overcast clouds",
+            "icon": "04n",
+            "temp": 56.7
           }
         ],
         "location": "San Jose",
         "source": "OpenWeather API",
-        "timestamp": "2026-12-08T03:21:58.809108"
+        "timestamp": "2026-12-12T06:55:58.905858"
       },
-      "timestamp": "2026-12-08T03:21:58.809108",
+      "timestamp": "2026-12-12T06:55:58.905858",
       "source": "OpenWeather API"
     },
     {
@@ -66,25 +66,25 @@
             "standings": "N/A"
           },
           {
-            "latest_game": "W 4-1 vs Knights (2026-11-27)",
+            "latest_game": "W 5-4 vs Kraken (2026-12-09)",
             "league": "NHL",
             "name": "San Jose Sharks",
-            "next_game": "vs Kraken on 2026-12-09",
+            "next_game": "vs Kings on 2026-12-12",
             "record": "Season in progress",
             "standings": "N/A"
           },
           {
-            "latest_game": "L 110-114 vs Jazz (2026-12-02)",
+            "latest_game": "W 142-117 vs Nuggets (2026-12-11)",
             "league": "NBA",
             "name": "Golden State Warriors",
-            "next_game": "@ Pelicans on 2026-12-08",
+            "next_game": "@ Cavaliers on 2026-12-13",
             "record": "Season in progress",
             "standings": "N/A"
           }
         ],
-        "timestamp": "2026-12-08T03:22:00.049340"
+        "timestamp": "2026-12-12T06:56:00.198108"
       },
-      "timestamp": "2026-12-08T03:22:00.049340",
+      "timestamp": "2026-12-12T06:56:00.198108",
       "source": "The Sports DB API"
     },
     {
@@ -93,49 +93,49 @@
         "articles": [
           {
             "category": "technology",
-            "published_at": "2026-12-07T23:21:34Z",
+            "published_at": "2026-12-11T20:57:05Z",
             "source": "TechCrunch",
-            "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-            "title": "Instinct and DoorDash team up for agent-led deliveries",
-            "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+            "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+            "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+            "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-08T00:40:03Z",
+            "published_at": "2026-12-11T23:13:05Z",
             "source": "The Verge",
-            "summary": "The Lego Smart Brick might not be the true technological marvel that The Lego Group\\'s rolling out this year. The company\\'s beginning to produce new Lego bricks that contain tiny working mechanisms - b",
-            "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
-            "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox"
+            "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed w",
+            "title": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-07T19:02:43Z",
+            "published_at": "2026-12-11T22:44:19Z",
             "source": "Ars Technica",
-            "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
-            "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-            "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/"
+            "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
+            "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+            "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-08T00:15:08Z",
-            "source": "Wired",
-            "summary": "In congressional testimony released Monday, Tim Teter offered a more cautious account than Jensen Huang of Nvidia\u2019s efforts to comply with US export controls.",
-            "title": "Jensen Huang and Nvidia\u2019s Top Lawyer Can\u2019t Get Their Stories Straight",
-            "url": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/"
-          },
-          {
-            "category": "technology",
-            "published_at": "2026-12-07T18:28:21Z",
+            "published_at": "2026-12-11T13:10:00Z",
             "source": "MIT Technology Review",
-            "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\u00a0sign up here. Cryptography\u2014which hides sensitive data like bank information ",
-            "title": "AI\u2019s cryptography scare exposed a communication problem that isn\u2019t going away",
-            "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+            "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don\u2019t know if it\u2019s actu",
+            "title": "The Download: AI\u2019s IVF gamble and Nvidia\u2019s anti-smuggling plan",
+            "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/"
+          },
+          {
+            "category": "technology",
+            "published_at": "2026-12-11T18:35:40Z",
+            "source": "TechCrunch",
+            "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+            "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+            "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
           }
         ],
         "source": "RSS Feeds (TechCrunch, The Verge, Ars Technica, Wired, MIT Tech Review, VentureBeat)",
-        "timestamp": "2026-12-08T03:22:00.805489"
+        "timestamp": "2026-12-12T06:56:00.946945"
       },
-      "timestamp": "2026-12-08T03:22:00.805489",
+      "timestamp": "2026-12-12T06:56:00.946945",
       "source": "RSS Feeds (TechCrunch, The Verge, Ars Technica, Wired, MIT Tech Review, VentureBeat)"
     },
     {
@@ -143,19 +143,35 @@
       "data": {
         "indexes": [
           {
-            "change": -69.4,
-            "change_percent": -0.95,
-            "is_positive": false,
+            "change": 17.9,
+            "change_percent": 0.25,
+            "is_positive": true,
             "name": "S&P 500",
             "symbol": "^GSPC",
-            "value": 7211.4
+            "value": 7052.9
+          },
+          {
+            "change": 17.9,
+            "change_percent": 0.25,
+            "is_positive": true,
+            "name": "NASDAQ",
+            "symbol": "^IXIC",
+            "value": 7052.9
+          },
+          {
+            "change": 17.9,
+            "change_percent": 0.25,
+            "is_positive": true,
+            "name": "DOW JONES",
+            "symbol": "^DJI",
+            "value": 7052.9
           }
         ],
-        "market_summary": "Markets declined on concerns about economic outlook.",
+        "market_summary": "Markets rallied across all major indexes on positive sentiment.",
         "source": "Alpha Vantage API (via ETF proxies)",
-        "timestamp": "2026-12-08T03:22:00.923364"
+        "timestamp": "2026-12-12T06:56:01.157190"
       },
-      "timestamp": "2026-12-08T03:22:00.923364",
+      "timestamp": "2026-12-12T06:56:01.157190",
       "source": "Alpha Vantage API (via ETF proxies)"
     }
   ]
