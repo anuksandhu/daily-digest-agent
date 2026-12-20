@@ -1,66 +1,63 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T18:51:05.895217",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T18:10:07.011954",
   "sections": [
     {
       "data": {
         "current": {
-          "description": "Mist",
-          "feels_like": 52.7,
-          "humidity": 84,
-          "icon": "50d",
-          "temp": 53.6,
-          "wind_speed": 4.6
+          "description": "Broken clouds",
+          "feels_like": 59.5,
+          "humidity": 73,
+          "icon": "04d",
+          "temp": 60.3,
+          "wind_speed": 15
         },
         "forecast": [
           {
-            "date": "2026-12-17",
-            "description": "Scattered clouds",
-            "icon": "03d",
-            "temp": 55
-          },
-          {
-            "date": "2026-12-18",
-            "description": "Clear sky",
-            "icon": "01n",
-            "temp": 64
-          },
-          {
-            "date": "2026-12-19",
-            "description": "Few clouds",
-            "icon": "02n",
-            "temp": 60.1
-          },
-          {
             "date": "2026-12-20",
-            "description": "Overcast clouds",
-            "icon": "04n",
-            "temp": 62.3
+            "description": "Broken clouds",
+            "icon": "04d",
+            "temp": 61
           },
           {
             "date": "2026-12-21",
-            "description": "Scattered clouds",
-            "icon": "03n",
-            "temp": 58.5
+            "description": "Light rain",
+            "icon": "10n",
+            "temp": 60.7
+          },
+          {
+            "date": "2026-12-22",
+            "description": "Clear sky",
+            "icon": "01n",
+            "temp": 53.8
+          },
+          {
+            "date": "2026-12-23",
+            "description": "Clear sky",
+            "icon": "01n",
+            "temp": 52.1
+          },
+          {
+            "date": "2026-12-24",
+            "description": "Overcast clouds",
+            "icon": "04n",
+            "temp": 57.9
           }
         ],
         "location": "San Jose",
-        "source": "OpenWeather API",
-        "timestamp": "2026-12-17T18:51:01.671763"
+        "timestamp": "2026-12-20T18:10:03.646088"
       },
       "name": "weather",
-      "source": "OpenWeather API",
-      "timestamp": "2026-12-17T18:51:01.671763"
+      "source": "OpenWeather API"
     },
     {
       "data": {
-        "source": "The Sports DB API",
         "teams": [
           {
             "latest_game": "W 27-12 vs Rams (2026-12-13)",
             "league": "NFL",
             "name": "San Francisco 49ers",
-            "next_game": "@ Chargers on 2026-12-18",
+            "next_game": "@ Chiefs on 2026-12-27",
             "record": "Season in progress",
             "standings": "N/A"
           },
@@ -68,7 +65,7 @@
             "latest_game": "W 5-2 vs Canucks (2026-12-15)",
             "league": "NHL",
             "name": "San Jose Sharks",
-            "next_game": "@ Knights on 2026-12-17",
+            "next_game": "@ Canucks on 2026-12-20",
             "record": "Season in progress",
             "standings": "N/A"
           },
@@ -76,87 +73,82 @@
             "latest_game": "W 142-117 vs Nuggets (2026-12-11)",
             "league": "NBA",
             "name": "Golden State Warriors",
-            "next_game": "@ Pacers on 2026-12-17",
+            "next_game": "@ Bucks on 2026-12-21",
             "record": "Season in progress",
             "standings": "N/A"
           }
         ],
-        "timestamp": "2026-12-17T18:51:03.683748"
+        "timestamp": "2026-12-20T18:10:05.545612"
       },
       "name": "sports",
-      "source": "The Sports DB API",
-      "timestamp": "2026-12-17T18:51:03.683748"
+      "source": "The Sports DB API"
     },
     {
       "data": {
         "articles": [
           {
             "category": "technology",
-            "published_at": "2026-12-17T18:29:37Z",
+            "published_at": "2026-12-20T17:26:34Z",
             "source": "TechCrunch",
-            "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-            "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
-            "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+            "summary": "Timoth\u00e9e Chalamet ended his fourth stint hosting \u201cSaturday NIght Live\u201d with an F-bomb and a plea to the AI industry.",
+            "title": "Timoth\u00e9e Chalamet closes SNL with a plea for AI guardrails",
+            "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-17T18:12:25Z",
+            "published_at": "2026-12-20T11:59:15Z",
             "source": "The Verge",
-            "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the ",
-            "title": "You can use Claude to dictate text in other apps and websites now",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+            "summary": "OpenAI says it has solved one of mathematics\\' most fiendish open problems, overcoming a challenge that has eluded some of the world\\'s best mathematicians for decades. If verified, it would add to a gr",
+            "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-17T13:00:01Z",
+            "published_at": "2026-12-20T12:05:36Z",
             "source": "Ars Technica",
-            "summary": "Company is working on device to treat Parkinson\u2019s with living brain cells, electronic components.",
-            "title": "Science Corp. is making a \"living\" brain implant",
-            "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/"
+            "summary": "Average global surface air temperature for an entire month was more than 2\u00b0 Celsius.",
+            "title": "What drove 2026\u2019s extraordinary heat and storms? El Ni\u00f1o is only part of the\u00a0answer.",
+            "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-17T18:42:51Z",
+            "published_at": "2026-12-20T12:00:00Z",
             "source": "Wired",
-            "summary": "The just-released models aren\u2019t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-            "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China\u2019s",
-            "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+            "summary": "Tired of AI-polished smartphone photos? Rolling Square\u2019s Await gives you charming, grainy snaps and automates the trip to the print shop.",
+            "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+            "url": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-17T13:10:00Z",
+            "published_at": "2026-12-18T13:10:00Z",
             "source": "MIT Technology Review",
-            "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It",
-            "title": "The Download: AI\u2019s year in 10 charts and China\u2019s grip on rare earths",
-            "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
+            "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One co",
+            "title": "The Download: Changing Hollywood\u2019s longevity narrative",
+            "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
           }
         ],
-        "source": "RSS Feeds (TechCrunch, The Verge, Ars Technica, Wired, MIT Tech Review, VentureBeat)",
-        "timestamp": "2026-12-17T18:51:04.743804"
+        "timestamp": "2026-12-20T18:10:06.437955"
       },
       "name": "tech",
-      "source": "RSS Feeds (TechCrunch, The Verge, Ars Technica, Wired, MIT Tech Review, VentureBeat)",
-      "timestamp": "2026-12-17T18:51:04.743804"
+      "source": "RSS Feeds (TechCrunch, The Verge, Ars Technica, Wired, MIT Tech Review, VentureBeat)"
     },
     {
       "data": {
         "indexes": [
           {
-            "change": 75.8,
-            "change_percent": 1.1,
+            "change": 105.53,
+            "change_percent": 1.47,
             "is_positive": true,
             "name": "S&P 500",
             "symbol": "^GSPC",
-            "value": 6961.5
+            "value": 7273.9
           }
         ],
         "market_summary": "Markets rallied across all major indexes on positive sentiment.",
-        "source": "Alpha Vantage API (via ETF proxies)",
-        "timestamp": "2026-12-17T18:51:05.121728"
+        "timestamp": "2026-12-20T18:10:06.852999"
       },
       "name": "market",
-      "source": "Alpha Vantage API (via ETF proxies)",
-      "timestamp": "2026-12-17T18:51:05.121728"
+      "source": "Alpha Vantage API (via ETF proxies)"
     }
   ]
 }

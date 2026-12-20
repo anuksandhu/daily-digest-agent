@@ -1,25 +1,25 @@
 {
-  "generation_id": "digest-20261217-185049",
-  "start_time": "2026-12-17T18:50:49.590119",
-  "end_time": "2026-12-17T18:51:09.559689",
-  "total_duration_ms": 19969.57,
+  "generation_id": "digest-20261220-181002",
+  "start_time": "2026-12-20T18:10:02.529349",
+  "end_time": "2026-12-20T18:10:10.260201",
+  "total_duration_ms": 7730.852,
   "success": true,
   "agent_durations": {
-    "coordinator": 19963.217
+    "coordinator": 7722.729
   },
   "tool_durations": {},
   "total_tokens": 0,
   "estimated_cost_usd": 0,
   "data_freshness_hours": 0.0,
   "source_reliability_score": 0.0,
-  "completeness_score": 1.0,
+  "completeness_score": 0.6,
   "tool_errors": 0,
   "retry_attempts": 0,
   "all_metrics": [
     {
       "name": "agent.coordinator.duration_ms",
-      "value": 19963.217,
-      "timestamp": "2026-12-17T18:51:09.558487",
+      "value": 7722.729,
+      "timestamp": "2026-12-20T18:10:10.258091",
       "tags": {
         "agent": "coordinator",
         "type": "agent"
@@ -27,26 +27,26 @@
     },
     {
       "name": "quality.completeness.score",
-      "value": 1.0,
-      "timestamp": "2026-12-17T18:51:09.558924",
+      "value": 0.6,
+      "timestamp": "2026-12-20T18:10:10.258673",
       "tags": {}
     },
     {
       "name": "quality.validation.errors",
-      "value": 0,
-      "timestamp": "2026-12-17T18:51:09.558926",
+      "value": 4,
+      "timestamp": "2026-12-20T18:10:10.258677",
       "tags": {}
     },
     {
       "name": "generation.total.duration_ms",
-      "value": 19969.422000000002,
-      "timestamp": "2026-12-17T18:51:09.559680",
+      "value": 7730.659000000001,
+      "timestamp": "2026-12-20T18:10:10.260182",
       "tags": {}
     },
     {
       "name": "generation.success",
       "value": 1.0,
-      "timestamp": "2026-12-17T18:51:09.559682",
+      "timestamp": "2026-12-20T18:10:10.260188",
       "tags": {}
     }
   ]
