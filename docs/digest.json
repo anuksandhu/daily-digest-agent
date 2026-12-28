@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T18:39:12.590000",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T23:40:25.207377",
   "sections": [
     {
       "name": "weather",
       "data": {
         "current": {
           "description": "Moderate rain",
-          "feels_like": 56.7,
-          "humidity": 86,
+          "feels_like": 52.8,
+          "humidity": 92,
           "icon": "10d",
-          "temp": 57.2,
-          "wind_speed": 16.1
+          "temp": 53.5,
+          "wind_speed": 9.6
         },
         "forecast": [
-          {
-            "date": "2026-12-26",
-            "description": "Moderate rain",
-            "icon": "10d",
-            "temp": 57.2
-          },
-          {
-            "date": "2026-12-27",
-            "description": "Broken clouds",
-            "icon": "04n",
-            "temp": 60
-          },
-          {
-            "date": "2026-12-28",
-            "description": "Overcast clouds",
-            "icon": "04n",
-            "temp": 58.8
-          },
           {
             "date": "2026-12-29",
             "description": "Overcast clouds",
             "icon": "04n",
-            "temp": 52.5
+            "temp": 53.5
           },
           {
             "date": "2026-12-30",
-            "description": "Heavy intensity rain",
+            "description": "Light rain",
             "icon": "10n",
-            "temp": 59.6
+            "temp": 60
+          },
+          {
+            "date": "2026-12-31",
+            "description": "Light rain",
+            "icon": "10n",
+            "temp": 55.6
+          },
+          {
+            "date": "2027-01-01",
+            "description": "Moderate rain",
+            "icon": "10n",
+            "temp": 58.6
+          },
+          {
+            "date": "2027-01-02",
+            "description": "Clear sky",
+            "icon": "01n",
+            "temp": 55.6
           }
         ],
         "location": "San Jose",
         "source": "OpenWeather API",
-        "timestamp": "2026-12-26T18:39:09.578561"
+        "timestamp": "2026-12-28T23:40:21.815767"
       },
-      "timestamp": "2026-12-26T18:39:09.578561",
+      "timestamp": "2026-12-28T23:40:21.815767",
       "source": "OpenWeather API"
     },
     {
@@ -61,30 +61,30 @@
             "latest_game": "W 27-12 vs Rams (2026-12-13)",
             "league": "NFL",
             "name": "San Francisco 49ers",
-            "next_game": "@ Chiefs on 2026-12-27",
+            "next_game": "vs Eagles on 2027-01-03",
             "record": "Season in progress",
             "standings": "N/A"
           },
           {
-            "latest_game": "W 5-2 vs Canucks (2026-12-15)",
+            "latest_game": "W 4-3 vs Knights (2026-12-27)",
             "league": "NHL",
             "name": "San Jose Sharks",
-            "next_game": "vs Knights on 2026-12-27",
+            "next_game": "@ Jets on 2026-12-29",
             "record": "Season in progress",
             "standings": "N/A"
           },
           {
-            "latest_game": "L 118-128 vs Mavericks (2026-12-23)",
+            "latest_game": "L 108-116 vs Nuggets (2026-12-26)",
             "league": "NBA",
             "name": "Golden State Warriors",
-            "next_game": "vs Nuggets on 2026-12-26",
+            "next_game": "vs Timberwolves on 2026-12-28",
             "record": "Season in progress",
             "standings": "N/A"
           }
         ],
-        "timestamp": "2026-12-26T18:39:11.587963"
+        "timestamp": "2026-12-28T23:40:23.894197"
       },
-      "timestamp": "2026-12-26T18:39:11.587963",
+      "timestamp": "2026-12-28T23:40:23.894197",
       "source": "The Sports DB API"
     },
     {
@@ -93,49 +93,49 @@
         "articles": [
           {
             "category": "technology",
-            "published_at": "2026-12-26T18:25:12Z",
+            "published_at": "2026-12-28T22:30:28Z",
             "source": "TechCrunch",
-            "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-            "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-            "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+            "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+            "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
+            "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-26T13:00:00Z",
+            "published_at": "2026-12-28T17:16:06Z",
             "source": "The Verge",
-            "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from othe",
-            "title": "One company says Congress just gave it a green light for deep-sea mining",
-            "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
+            "summary": "If you didn\u2019t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once ",
+            "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+            "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-25T11:00:28Z",
+            "published_at": "2026-12-28T17:05:07Z",
             "source": "Ars Technica",
-            "summary": "This holiday season, give the gift of repairability.",
-            "title": "My smoke alarm expired like a carton of milk\u2014your holiday gadgets don\u2019t have to",
-            "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
+            "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+            "title": "Why zombie-ant corpses linger longer",
+            "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-26T11:00:00Z",
+            "published_at": "2026-12-28T11:00:00Z",
             "source": "Wired",
-            "summary": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn\u2019t such a pain to use.",
-            "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
-            "url": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/"
+            "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+            "title": "Math Drama Is Officially the Sexiest Drama",
+            "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/"
           },
           {
             "category": "technology",
-            "published_at": "2026-12-25T10:00:00Z",
+            "published_at": "2026-12-28T10:00:00Z",
             "source": "MIT Technology Review",
-            "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, an",
-            "title": "Tiny trackers are unlocking the lives of insects",
-            "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+            "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person\u2019s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might",
+            "title": "This invisible light could make indoor air safer",
+            "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
           }
         ],
         "source": "RSS Feeds (TechCrunch, The Verge, Ars Technica, Wired, MIT Tech Review, VentureBeat)",
-        "timestamp": "2026-12-26T18:39:12.128949"
+        "timestamp": "2026-12-28T23:40:24.841749"
       },
-      "timestamp": "2026-12-26T18:39:12.128949",
+      "timestamp": "2026-12-28T23:40:24.841749",
       "source": "RSS Feeds (TechCrunch, The Verge, Ars Technica, Wired, MIT Tech Review, VentureBeat)"
     },
     {
@@ -143,35 +143,19 @@
       "data": {
         "indexes": [
           {
-            "change": 0,
-            "change_percent": 0,
+            "change": -16.5,
+            "change_percent": -0.22,
             "is_positive": false,
             "name": "S&P 500",
             "symbol": "^GSPC",
-            "value": 7402.3
-          },
-          {
-            "change": 0,
-            "change_percent": 0,
-            "is_positive": false,
-            "name": "NASDAQ",
-            "symbol": "^IXIC",
-            "value": 0
-          },
-          {
-            "change": 0,
-            "change_percent": 0,
-            "is_positive": false,
-            "name": "DOW JONES",
-            "symbol": "^DJI",
-            "value": 0
+            "value": 7385.8
           }
         ],
         "market_summary": "Markets declined on concerns about economic outlook.",
         "source": "Alpha Vantage API (via ETF proxies)",
-        "timestamp": "2026-12-26T18:39:12.526186"
+        "timestamp": "2026-12-28T23:40:25.207377"
       },
-      "timestamp": "2026-12-26T18:39:12.526186",
+      "timestamp": "2026-12-28T23:40:25.207377",
       "source": "Alpha Vantage API (via ETF proxies)"
     }
   ]
