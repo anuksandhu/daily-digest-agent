@@ -1,11 +1,11 @@
 {
-  "generation_id": "digest-20261231-204734",
-  "start_time": "2026-12-31T20:47:34.661055",
-  "end_time": "2026-12-31T20:47:35.478854",
-  "total_duration_ms": 817.7990000000001,
+  "generation_id": "digest-20270101-211020",
+  "start_time": "2027-01-01T21:10:20.886358",
+  "end_time": "2027-01-01T21:10:28.253441",
+  "total_duration_ms": 7367.083,
   "success": true,
   "agent_durations": {
-    "coordinator": 790.621
+    "coordinator": 7360.005
   },
   "tool_durations": {},
   "total_tokens": 0,
@@ -18,8 +18,8 @@
   "all_metrics": [
     {
       "name": "agent.coordinator.duration_ms",
-      "value": 790.621,
-      "timestamp": "2026-12-31T20:47:35.455805",
+      "value": 7360.005,
+      "timestamp": "2027-01-01T21:10:28.252151",
       "tags": {
         "agent": "coordinator",
         "type": "agent"
@@ -28,25 +28,25 @@
     {
       "name": "quality.completeness.score",
       "value": 0.9,
-      "timestamp": "2026-12-31T20:47:35.456180",
+      "timestamp": "2027-01-01T21:10:28.252595",
       "tags": {}
     },
     {
       "name": "quality.validation.errors",
       "value": 1,
-      "timestamp": "2026-12-31T20:47:35.456182",
+      "timestamp": "2027-01-01T21:10:28.252598",
       "tags": {}
     },
     {
       "name": "generation.total.duration_ms",
-      "value": 817.653,
-      "timestamp": "2026-12-31T20:47:35.478844",
+      "value": 7366.896,
+      "timestamp": "2027-01-01T21:10:28.253429",
       "tags": {}
     },
     {
       "name": "generation.success",
       "value": 1.0,
-      "timestamp": "2026-12-31T20:47:35.478846",
+      "timestamp": "2027-01-01T21:10:28.253432",
       "tags": {}
     }
   ]
